@@ -145,6 +145,26 @@ please run:
 🍺  /usr/local/Cellar/cmu-pocketsphinx/HEAD: 35 files, 34M, built in 65 seconds
 ```
 
+## cmu-sphinxtrain
+
+```
+$ brew install --HEAD watsonbox/cmu-sphinx/cmu-sphinxtrain
+==> Installing cmu-sphinxtrain from watsonbox/homebrew-cmu-sphinx
+==> Cloning https://github.com/cmusphinx/sphinxtrain.git
+Cloning into '/Library/Caches/Homebrew/cmu-sphinxtrain--git'...
+remote: Counting objects: 1613, done.
+remote: Compressing objects: 100% (1206/1206), done.
+remote: Total 1613 (delta 372), reused 1282 (delta 225), pack-reused 0
+Receiving objects: 100% (1613/1613), 8.40 MiB | 5.19 MiB/s, done.
+Resolving deltas: 100% (372/372), done.
+Checking connectivity... done.
+==> Checking out branch master
+==> ./autogen.sh
+==> ./configure --prefix=/usr/local/Cellar/cmu-sphinxtrain/HEAD
+==> make install
+🍺  /usr/local/Cellar/cmu-sphinxtrain/HEAD: 237 files, 4.9M, built in 83 seconds
+```
+
 ## Test
 
 ```
